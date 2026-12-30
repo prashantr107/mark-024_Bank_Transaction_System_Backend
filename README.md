@@ -1,6 +1,6 @@
 # Backend Ledger
 
-A bank transaction ledger system built with Node.js, Express, and MongoDB. Implements double-entry accounting, JWT authentication, idempotent transfers, and immutable ledger entries.
+A bank transaction ledger system built with Node.js, Express, and MongoDB. Implements double-entry accounting, JWT authentication, idempotent transfers, and immutable ledger entries.....
 
 ## Live Demo
 Check out the live deployment here: [https://mark-024-bank-transaction-system-backend.onrender.com](https://mark-024-bank-transaction-system-backend.onrender.com)
